@@ -1,6 +1,6 @@
 export const VERSION = '1.4.1';
 export const CHECKED = '2026-09-28';
-export const LAB = 'https://denniswessman-hub.github.io/samband/';
+export const SPELLING_PRACTICE = 'https://denniswessman-hub.github.io/bokstavering-samband/';
 export const precedence = 'Aktuell sambandstablå, lokal programmering och lärarnas instruktioner har alltid företräde.';
 
 // Originalfiler och privata meddelanden ingår inte. Referenser avser kursens källmaterial.
